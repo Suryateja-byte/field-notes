@@ -90,7 +90,7 @@ export function LetterForm() {
       return;
     }
 
-    setFormError("The letter did not send. Write directly: [FILL email].");
+    setFormError("The letter did not send. Write directly: deverakondasuryatheja@gmail.com.");
   };
 
   if (success) {

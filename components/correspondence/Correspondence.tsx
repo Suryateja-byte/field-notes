@@ -1,5 +1,5 @@
 import { Footer } from "@/components/furniture/Footer";
-import { PaperCard, PlateNumber } from "@/components/primitives";
+import { InkLink, PaperCard, PlateNumber } from "@/components/primitives";
 import { LetterForm } from "./LetterForm";
 
 export function Correspondence() {
@@ -18,9 +18,20 @@ export function Correspondence() {
             owner may rewrite]
           </p>
           <div className="correspondence__links" aria-label="Direct links">
-            <span>GitHub</span>
-            <span>LinkedIn</span>
-            <span>[FILL email]</span>
+            <InkLink href="https://github.com/Suryateja-byte" target="_blank" rel="noopener noreferrer">
+              GitHub
+            </InkLink>
+            <InkLink
+              href="https://www.linkedin.com/in/surya-theja-konda"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </InkLink>
+            <InkLink href="mailto:deverakondasuryatheja@gmail.com">
+              deverakondasuryatheja@gmail.com
+            </InkLink>
+            {/* E10: stays plain text until the PDF lands at public/expedition-report.pdf */}
             <span>Expedition report (PDF)</span>
           </div>
         </div>

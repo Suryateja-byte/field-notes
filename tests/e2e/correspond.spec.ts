@@ -69,7 +69,9 @@ test("letter form preserves values on error and shows success on retry", async (
   await expect(page.locator("#letter-body")).toHaveValue(validLetter.letter);
   await page.getByRole("button", { name: "Seal and send" }).click();
 
-  await expect(page.getByText("The letter did not send. Write directly: [FILL email].")).toBeVisible();
+  await expect(
+    page.getByText("The letter did not send. Write directly: deverakondasuryatheja@gmail.com."),
+  ).toBeVisible();
   await expect(page.locator("#letter-body")).toHaveValue(validLetter.letter);
 
   await page.getByRole("button", { name: "Seal and send" }).click();

@@ -12,8 +12,17 @@ export function Footer() {
         <InkLink href="#correspondence">Correspondence</InkLink>
       </nav>
       <div className="journal-footer__row" aria-label="External links">
-        <span className="text-ink-500">GitHub</span>
-        <span className="text-ink-500">LinkedIn</span>
+        <InkLink href="https://github.com/Suryateja-byte" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </InkLink>
+        <InkLink
+          href="https://www.linkedin.com/in/surya-theja-konda"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </InkLink>
+        {/* E10: stays plain text until the PDF lands at public/expedition-report.pdf */}
         <span className="text-ink-500">Expedition report (PDF)</span>
       </div>
       <p className="journal-footer__colophon">

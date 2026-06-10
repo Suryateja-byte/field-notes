@@ -126,6 +126,11 @@ const jsonLd = [
     "@type": "Person",
     name: "Surya Konda",
     jobTitle: "AI Engineer",
+    email: "mailto:deverakondasuryatheja@gmail.com",
+    sameAs: [
+      "https://github.com/Suryateja-byte",
+      "https://www.linkedin.com/in/surya-theja-konda",
+    ],
     address: {
       "@type": "PostalAddress",
       addressLocality: "Dallas-Fort Worth",
