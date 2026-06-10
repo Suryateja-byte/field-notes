@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Procedural postmark placeholder">
+  <rect width="160" height="160" fill="none"/>
+  <g fill="none" stroke="#2a2116" stroke-linecap="round" opacity=".82">
+    <circle cx="80" cy="80" r="52" stroke-width="3"/>
+    <circle cx="80" cy="80" r="43" stroke-width="1.5" stroke-dasharray="3 6"/>
+    <path d="M26 45h34M101 45h33M22 60h41M98 60h40M21 100h39M101 100h38M28 115h31M101 115h31" stroke-width="1.5"/>
+    <path d="M54 83c17-28 35-28 52 0" stroke-width="2"/>
+    <path d="M55 88c18 18 35 18 51 0" stroke-width="2"/>
+  </g>
+  <text x="80" y="75" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-variant="small-caps" fill="#2a2116">FIELD</text>
+  <text x="80" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-variant="small-caps" fill="#2a2116">POST</text>
+</svg>

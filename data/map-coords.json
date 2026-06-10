@@ -1,0 +1,91 @@
+{
+  "generatedAt": "2026-06-09T00:00:00.000Z",
+  "provider": "local-deterministic",
+  "model": "field-notes-hash-embedding-32",
+  "sourceHash": "b74a480d083c475f87a18172ca5f4dc36f863316069a6d99359bf558d907447e",
+  "unitsPerCosine": 563.06,
+  "points": [
+    {
+      "slug": "roomshare",
+      "kind": "specimen",
+      "title": "RoomShare",
+      "binomial": "Habitatio communis",
+      "plate": 3,
+      "oneLiner": "A room-sharing platform with semantic search and contact-first booking.",
+      "embedText": "Room-sharing marketplace with semantic listing search, pgvector embeddings, PostGIS geosearch, contact-first booking, soft-hold booking behavior, Fair Housing-aware matching, Stripe monetization, and Playwright coverage.\n",
+      "href": "#plate-iii",
+      "x": 802,
+      "y": 140,
+      "shape": "/engravings/islands/island-1.svg"
+    },
+    {
+      "slug": "dependency-radar",
+      "kind": "specimen",
+      "title": "DependencyRadar",
+      "binomial": "Speculatrix dependentiarum",
+      "plate": 4,
+      "oneLiner": "A dependency-survey instrument for graph risk, policy drift, and CI evidence.",
+      "embedText": "Dependency analysis system that surveys package graphs, detects dependency risk, records policy drift, and reports CI evidence for engineering review.\n",
+      "href": "#plate-iv",
+      "x": 302.7,
+      "y": 171.7,
+      "shape": "/engravings/islands/island-2.svg"
+    },
+    {
+      "slug": "optpal",
+      "kind": "specimen",
+      "title": "OPTPal",
+      "binomial": "Custos visarum",
+      "plate": 5,
+      "oneLiner": "A visa and document assistant shaped around retrieval, extraction, and review.",
+      "embedText": "Visa and document assistant using retrieval augmented generation, structured extraction, evaluation harnesses, deployment notes, and review-centered workflows for sensitive paperwork.\n",
+      "href": "#plate-v",
+      "x": 1088,
+      "y": 419.5,
+      "shape": "/engravings/islands/island-3.svg"
+    },
+    {
+      "slug": "restricted",
+      "kind": "specimen",
+      "title": "Production systems, Capital One",
+      "binomial": "Specimen sigillatum",
+      "plate": 6,
+      "oneLiner": "Specimen sealed under company covenant; methods discussed in person.",
+      "embedText": "Restricted production AI systems involving retrieval, guardrail layers, deployment practice, monitoring, and ML engineering under company covenant.\n",
+      "href": "#plate-vi",
+      "x": 890.9,
+      "y": 609.7,
+      "shape": "/engravings/islands/island-4.svg"
+    },
+    {
+      "slug": "deliberate-skills",
+      "title": "deliberate-skills",
+      "oneLiner": "A practice log for deliberate skill acquisition and tool use.",
+      "embedText": "Deliberate skills practice system for tracking skill acquisition, exercises, feedback loops, and applied engineering learning.",
+      "kind": "islet",
+      "x": 520.4,
+      "y": 375.3,
+      "shape": "/engravings/islands/island-1.svg"
+    },
+    {
+      "slug": "filch",
+      "title": "Filch",
+      "oneLiner": "A small utility project for extracting and organizing useful fragments.",
+      "embedText": "Small utility project focused on extracting useful fragments, organizing references, and reducing repeated manual retrieval work.",
+      "kind": "islet",
+      "x": 442.8,
+      "y": 660,
+      "shape": "/engravings/islands/island-2.svg"
+    },
+    {
+      "slug": "career-ops",
+      "title": "career-ops",
+      "oneLiner": "Operational notes for applications, interviews, and portfolio evidence.",
+      "embedText": "Career operations notes for applications, interview preparation, portfolio evidence, correspondence, and role targeting.",
+      "kind": "islet",
+      "x": 112,
+      "y": 402.2,
+      "shape": "/engravings/islands/island-3.svg"
+    }
+  ]
+}

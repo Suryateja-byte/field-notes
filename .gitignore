@@ -1,0 +1,14 @@
+.next/
+node_modules/
+playwright-report/
+test-results/
+.lighthouseci/
+lhci_reports/
+C:*
+.env
+.env*.local
+*.tsbuildinfo
+coverage/
+
+# raw image generations (staging; finals live in public/)
+assets-raw/

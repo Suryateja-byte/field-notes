@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" role="img" aria-label="Procedural sea serpent engraving">
+  <rect width="360" height="220" fill="none"/>
+  <path d="M33 151c38-59 81 34 122-16 34-41 68-54 102-18 21 23 39 26 67 2" fill="none" stroke="#2A2116" stroke-width="8" stroke-linecap="round"/>
+  <path d="M33 151c38-59 81 34 122-16 34-41 68-54 102-18 21 23 39 26 67 2" fill="none" stroke="#F5EFE0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M292 113c18-27 39-37 51-21 7 10 1 29-17 36-14 5-27-2-34-15Z" fill="none" stroke="#2A2116" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m334 90 12-19M342 103l17-3M300 105l-18-16" fill="none" stroke="#2A2116" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="329" cy="101" r="3" fill="#7C2D26"/>
+  <path d="M63 139c8 9 15 15 22 18M113 153c9-1 17-4 25-10M164 126c8-12 17-20 27-25M217 99c10 1 20 7 29 17M262 119c8 8 17 12 27 11" fill="none" stroke="#6B583F" stroke-width="2" stroke-linecap="round"/>
+</svg>

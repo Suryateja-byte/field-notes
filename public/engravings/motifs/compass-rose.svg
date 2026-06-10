@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img" aria-label="Procedural compass rose engraving">
+  <rect width="280" height="280" fill="none"/>
+  <circle cx="140" cy="140" r="96" fill="none" stroke="#2A2116" stroke-width="3"/>
+  <circle cx="140" cy="140" r="72" fill="none" stroke="#C9BBA0" stroke-width="1.5"/>
+  <path d="m140 22 18 96 80 22-80 22-18 96-18-96-80-22 80-22Z" fill="none" stroke="#2A2116" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m140 74 12 66-12 66-12-66ZM74 140l66-12 66 12-66 12Z" fill="#A98435" fill-opacity=".35" stroke="#2A2116" stroke-width="1.5"/>
+  <path d="M67 67 120 126M213 67l-53 59M213 213l-53-59M67 213l53-59" fill="none" stroke="#6B583F" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="140" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#2A2116">N</text>
+  <text x="140" y="244" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#2A2116">S</text>
+  <text x="237" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#2A2116">E</text>
+  <text x="43" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#2A2116">W</text>
+</svg>

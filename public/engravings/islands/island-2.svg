@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-label="Procedural island engraving">
+  <rect width="320" height="220" fill="#F5EFE0"/>
+  <path d="M55 134c-12-24 7-49 42-56 30-6 47 4 71-9 34-18 78-5 92 27 11 26-7 55-40 66-23 8-44 2-63 14-27 16-67 11-90-9-11-10-11-21-12-33Z" fill="none" stroke="#2A2116" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M78 128c45-18 98-25 159-7M84 149c38-9 78-11 121-6M120 95c29-5 62-3 97 7M157 78c26 6 47 17 64 34" fill="none" stroke="#6B583F" stroke-width="2" stroke-linecap="round"/>
+  <path d="m77 116-20-15M96 99 82 78M121 90l-3-25M147 87l8-24M177 87l17-20M204 96l26-11M224 112l30-1M230 133l27 12M214 151l19 23M187 161l8 27M157 162l-5 29M129 155l-18 23M101 146l-27 9" fill="none" stroke="#C9BBA0" stroke-width="1.3" stroke-linecap="round"/>
+</svg>
