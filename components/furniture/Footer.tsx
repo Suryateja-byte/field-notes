@@ -22,8 +22,9 @@ export function Footer() {
         >
           LinkedIn
         </InkLink>
-        {/* E10: stays plain text until the PDF lands at public/expedition-report.pdf */}
-        <span className="text-ink-500">Expedition report (PDF)</span>
+        <InkLink href="/expedition-report.pdf" target="_blank" rel="noopener">
+          Expedition report (PDF)
+        </InkLink>
       </div>
       <p className="journal-footer__colophon">
         Set in Caslon, Garamond &amp; Fell types. Engraved by machine, examined by

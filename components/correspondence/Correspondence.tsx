@@ -31,8 +31,9 @@ export function Correspondence() {
             <InkLink href="mailto:deverakondasuryatheja@gmail.com">
               deverakondasuryatheja@gmail.com
             </InkLink>
-            {/* E10: stays plain text until the PDF lands at public/expedition-report.pdf */}
-            <span>Expedition report (PDF)</span>
+            <InkLink href="/expedition-report.pdf" target="_blank" rel="noopener">
+              Expedition report (PDF)
+            </InkLink>
           </div>
         </div>
         <PaperCard className="letter-sheet">
