@@ -109,6 +109,40 @@ python training/train_tensorflow_category.py --epochs 200
 Checkpoints land in `training/artifacts/` (git-ignored). Point the service at
 them with the `PRIORITY_WEIGHTS` and `CATEGORY_WEIGHTS` environment variables.
 
+### Optional LangChain + AWS Bedrock integration
+
+`app/langchain_aws_actions.py` is an **optional** add-on for turning a triaged
+note into a richer, LLM-generated action plan. It is **not invoked by the
+default service** — the FastAPI endpoints work without it, and **no AWS
+credentials are required** to run the base service or its tests.
+
+- **LangChain** (`ChatPromptTemplate`) builds a structured action-plan prompt
+  from the note plus its category/priority/summary.
+- **boto3** provides a thin factory (`build_bedrock_runtime_client`) for an AWS
+  **Bedrock Runtime** client, and `build_bedrock_payload` maps the prompt onto
+  the Bedrock Anthropic Messages API shape.
+
+Prompt construction and payload building are pure and offline; only an explicit
+`invoke_model` call against the client reaches AWS and incurs cost.
+
+```python
+from app.langchain_aws_actions import (
+    build_action_messages, build_bedrock_payload, build_bedrock_runtime_client,
+)
+
+messages = build_action_messages(
+    note="Customer reported repeated timeout errors after the latest deployment.",
+    category="infrastructure", priority="high",
+    summary="Deployment issue causing repeated timeout errors.",
+)
+payload = build_bedrock_payload(messages)        # JSON-serializable dict, no AWS call
+
+# Optional, requires AWS credentials + cost:
+# import json
+# client = build_bedrock_runtime_client(region_name="us-east-1")
+# client.invoke_model(modelId=payload["modelId"], body=json.dumps(payload))
+```
+
 ## Test
 
 ```bash

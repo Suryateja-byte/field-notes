@@ -1,0 +1,10 @@
+# Convenience dependency manifest for the optional Field Notes AI Triage Engine.
+# The Next.js app does not require this file; it is for the FastAPI AI service
+# under services/ai-triage-engine/.
+-r services/ai-triage-engine/requirements.txt
+
+# Optional LLM/AWS integration helpers
+langchain
+langchain-core
+boto3
+botocore
