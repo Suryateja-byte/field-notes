@@ -1,0 +1,20 @@
+# Local runtime for the optional Field Notes AI Triage Engine.
+#
+#   docker compose -f docker-compose.ai.yml up --build
+#
+# Service is exposed on http://localhost:8001 (interactive docs at /docs).
+services:
+  ai-triage-engine:
+    build:
+      context: ./services/ai-triage-engine
+      dockerfile: Dockerfile
+    image: fieldnotes/ai-triage-engine:local
+    container_name: fieldnotes-ai-triage
+    ports:
+      - "8001:8001"
+    environment:
+      # Point these at trained checkpoints to override the deterministic priors.
+      # PRIORITY_WEIGHTS: /service/artifacts/priority_net.pt
+      # CATEGORY_WEIGHTS: /service/artifacts/category_net.weights.h5
+      TF_CPP_MIN_LOG_LEVEL: "2"
+    restart: unless-stopped

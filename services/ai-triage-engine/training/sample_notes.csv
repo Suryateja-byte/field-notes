@@ -1,0 +1,31 @@
+note,category,priority
+"Customer reported repeated timeout errors after the latest deployment.",infrastructure,high
+"Production API is returning 500 errors for every request since the rollout.",bug,high
+"The staging server keeps going down and the cluster will not scale up.",infrastructure,high
+"Possible security breach: unauthorized access detected on the admin account.",security,high
+"Users are reporting a data leak through the public export endpoint.",security,high
+"Login page throws a null pointer exception intermittently.",bug,medium
+"Dashboard load time has degraded and feels slow under heavy load.",performance,medium
+"Memory usage spikes to 90% during the nightly batch job.",performance,medium
+"A paying customer complained about repeated failures when uploading files.",customer,high
+"Client requested a small tweak to the export date format.",customer,low
+"Found a typo in the onboarding guide; the readme link is broken.",documentation,low
+"The API reference is unclear about pagination defaults.",documentation,low
+"Container restarts every few minutes due to a failing health check.",infrastructure,high
+"CSRF protection appears to be missing on the settings form.",security,medium
+"Search results are lagging and the query optimizer needs tuning.",performance,medium
+"Checkout crashes with an exception when the cart is empty.",bug,high
+"Customer feedback: the new layout is confusing on mobile.",customer,medium
+"Network latency increased after the DNS change this morning.",infrastructure,medium
+"Stack trace shows a regression in the payment module after the merge.",bug,high
+"Throughput dropped and CPU is pegged on the worker nodes.",performance,high
+"Subscriber churn is rising; several clients mentioned slow support.",customer,medium
+"Update the deployment runbook to mention the new rollback step.",documentation,low
+"Brief note about the offsite schedule for next week.",other,low
+"Reminder to review the quarterly metrics deck.",other,low
+"Password reset emails are not being delivered to some users.",bug,high
+"The contributor guide is missing a section on running tests.",documentation,low
+"Latency spike correlated with the new caching container rollout.",infrastructure,medium
+"Exploit attempt blocked by the firewall but worth investigating.",security,medium
+"Optimize the report generation; it is slow for large accounts.",performance,low
+"Customer asked whether bulk export is on the roadmap.",customer,low

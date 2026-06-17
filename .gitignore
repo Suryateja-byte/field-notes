@@ -12,3 +12,17 @@ coverage/
 
 # raw image generations (staging; finals live in public/)
 assets-raw/
+
+# --- Field Notes AI Triage Engine (services/ + clients/) ---
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+services/ai-triage-engine/.venv/
+services/ai-triage-engine/training/artifacts/
+# Go
+clients/go-fieldnotes-cli/*.test
+# Java
+clients/java-fieldnotes-client/target/
+# Go workspace sums (no external deps today, but be safe)
+go.work.sum

@@ -1,0 +1,6 @@
+// Go workspace so the Go CLI client can be run/tested from the repo root,
+// e.g. `go run ./clients/go-fieldnotes-cli --note "..."`.
+// This file is inert for the Next.js app and only affects Go tooling.
+go 1.22
+
+use ./clients/go-fieldnotes-cli
