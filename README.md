@@ -31,6 +31,8 @@ returns a **category**, **priority**, **risk score** (`priority_score`), a short
 | API client | **Java** | Typed SDK for service integration (OkHttp + Jackson) |
 | Runtime | **Docker** | Containerized local runtime via Docker Compose |
 | CI | **GitHub Actions** | Lightweight checks for the API and both clients (`.github/workflows/ai-triage-ci.yml`) |
+| Action planning | **LangChain** | Optional prompt template for structured triage action recommendations |
+| Cloud integration | **AWS / boto3 / Bedrock Runtime** | Optional client factory for cloud LLM action-plan generation |
 
 The models are deliberately tiny and ship with deterministic prior weights, so
 the service is reproducible and **no trained binaries are committed**. The

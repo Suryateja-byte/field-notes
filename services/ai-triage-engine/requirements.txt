@@ -8,3 +8,7 @@ pandas
 scikit-learn
 pytest
 httpx
+langchain
+langchain-core
+boto3
+botocore
